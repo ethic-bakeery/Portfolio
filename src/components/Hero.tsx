@@ -24,7 +24,7 @@ export default function Hero() {
   };
   const [text, setText] = useState("");
   const [isTypingComplete, setIsTypingComplete] = useState(false);
-  const fullText = "Curious security analyst focused on detection, forensics, and problem-solving"
+  const fullText = "focused on detection engineering,automation, and problem-solving"
 
 ;
 
@@ -66,7 +66,7 @@ export default function Hero() {
             variants={item}
             className="mb-6 font-mono text-4xl font-bold leading-tight tracking-tight md:text-6xl"
           >
-            Aspiring Security Analyst
+            Aspiring Security Engineer
           </motion.h1>
 
           <motion.p
