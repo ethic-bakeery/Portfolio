@@ -76,13 +76,13 @@ export default function AboutPage() {
                 className="prose prose-lg dark:prose-invert"
               >
                 <p>
-                  I'm Abubakar Usman, a cybersecurity enthusiast and blue team specialist passionate about protecting digital environments. I specialize in threat hunting, incident response, malware analysis, and digital forensics, with hands-on experience using industry-grade tools and frameworks.
+                  I'm Abubakar Usman, a SOC Analyst focused on protecting digital environments. I monitor alerts, investigate suspicious activity, escalate real incidents, and document my findings clearly.
                 </p>
                 <p>
-                  I love breaking down complex threats, automating security tasks, and building security-focused software that empowers teams to act faster and smarter. Whether analyzing logs, developing detection rules, or building secure platforms, I take a proactive, research-driven approach.
+                  I also hunt for threats and improve detection rules to cut false alarms and speed up response. I write detections in Sigma, YARA, and Suricata, work with AWS, Azure, and Google Cloud, and build Python tools that automate repetitive work.
                 </p>
                 <p>
-                  I’m currently pursuing my B.Tech in Computer Science and Engineering with a specialization in cybersecurity at SRM Institute of Science and Technology. I also hold a diploma in IT and possess expertise in SOC operations, red teaming, and defensive analysis.
+                  I’m moving toward security engineering, building the detections and automation that help security teams scale. I graduated with a B.Tech in Computer Science and Engineering (cybersecurity specialization) from SRM Institute of Science and Technology, and I also hold a diploma in IT.
                 </p>
               </motion.div>
             </div>
@@ -96,7 +96,7 @@ export default function AboutPage() {
               <CodeBracketIcon className="mb-4 h-8 w-8 text-primary" />
               <h3 className="mb-2 font-semibold">Technical Expertise</h3>
               <p className="text-sm text-muted-foreground">
-                Blue Team Ops, SIEM, Threat Hunting, Malware Analysis, Digital Forensics, and Secure Web App Development
+                Detection rules (Sigma, YARA, Suricata), SIEM, Threat Hunting, Incident Response, Digital Forensics, AWS, Azure and Google Cloud, Python Automation
               </p>
             </div>
 
@@ -113,7 +113,7 @@ export default function AboutPage() {
               <BriefcaseIcon className="mb-4 h-8 w-8 text-primary" />
               <h3 className="mb-2 font-semibold">Experience</h3>
               <p className="text-sm text-muted-foreground">
-                SOC Analyst, Threat Hunter, Automation Developer, and Bug Bounty Hunter with real-world vulnerability disclosures
+                SOC Analyst, Threat Hunter, Automation Developer, and Bug Bounty Hunter
               </p>
             </div>
           </motion.div>
@@ -124,12 +124,13 @@ export default function AboutPage() {
           >
             <h2 className="mb-4 text-2xl font-bold">What I Do</h2>
             <ul className="list-disc space-y-2 pl-6">
+              <li>Monitor alerts, investigate suspicious activity, and escalate confirmed incidents</li>
               <li>Hunt for threats and anomalies using MITRE ATT&CK, Sigma, and YARA</li>
-              <li>Analyze memory dumps and disk images to trace malware behavior</li>
+              <li>Write and tune detection rules to cut false alarms and speed up response</li>
               <li>Automate incident triage, phishing analysis, and reporting workflows</li>
-              <li>Write detection rules and scripts to improve SOC response time</li>
-              <li>Contribute to bug bounty programs by identifying vulnerabilities</li>
+              <li>Analyze memory dumps and disk images to trace malware behavior</li>
               <li>Build security tools like audit scripts, network monitors, and analyzers</li>
+              <li>Look for vulnerabilities through bug bounty programs</li>
             </ul>
 
             <h2 className="mb-4 mt-8 text-2xl font-bold">Core Values</h2>
