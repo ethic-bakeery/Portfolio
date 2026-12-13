@@ -148,7 +148,7 @@ const certificates = [
     url: "https://skillbuilder.aws/learn/S2N5PM41ZK/aws-security-fundamentals/E71QQGTCRZ",
     verifyUrl: "",
     description: "Covers core AWS cloud security concepts, including the Shared Responsibility Model, IAM access control, data encryption, securing network access to AWS resources, and security logging and monitoring services.",
-    image: "/sc.png"
+    image: "/sec.png"
   }
 ];
 
