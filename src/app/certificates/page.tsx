@@ -130,7 +130,7 @@ const certificates = [
     url: "https://skillbuilder.aws/learn/M979PDX2YR/aws-security-architecture-defenseindepth-for-production-workloads/HFTEYF6YY3",
     verifyUrl: "",
     description: "Covers designing layered defense-in-depth security architectures for production AWS workloads. Combines IAM policies, Service Control Policies (SCPs), and Resource Control Policies (RCPs) with the AWS Shared Responsibility Model to catch failures across control layers and align with frameworks like SOC 2, HIPAA, and PCI DSS.",
-    image: "/defensed.PNG"
+    image: "/defensed.png"
   },
   {
     title: "AWS Cloud Practitioner Essentials",
@@ -139,7 +139,7 @@ const certificates = [
     url: "https://aws.amazon.com/training/learn-about/cloud-practitioner/",
     verifyUrl: "",
     description: "Covers foundational AWS Cloud concepts, core compute, storage, networking, and database services, billing and pricing models, and cloud architecture principles.",
-    image: "/cloudp.PNG"
+    image: "/cloudp.png"
   },
   {
     title: "AWS Security Fundamentals",
@@ -148,7 +148,7 @@ const certificates = [
     url: "https://skillbuilder.aws/learn/S2N5PM41ZK/aws-security-fundamentals/E71QQGTCRZ",
     verifyUrl: "",
     description: "Covers core AWS cloud security concepts, including the Shared Responsibility Model, IAM access control, data encryption, securing network access to AWS resources, and security logging and monitoring services.",
-    image: "/sc.PNG"
+    image: "/sc.png"
   }
 ];
 
