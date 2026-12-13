@@ -113,6 +113,42 @@ const certificates = [
     verifyUrl: "https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-1WBWYW7QFM.pdf",
     description: "The Web Fundamentals learning path teaches you how to attack web applications, starting with the basics of how they work. You'll learn industry-standard tools, exploit common vulnerabilities like SQL injection and XSS, and use Burp Suite for web security assessments. After completing this path, you'll be able to apply your skills in professional security assessments and interviews.",
     image: "/web.PNG"
+  },
+  {
+    title: "Falcon Threat Hunter Learning Path",
+    provider: "CrowdStrike University",
+    providerUrl: "https://www.crowdstrike.com/en-us/crowdstrike-university/",
+    url: "https://www.crowdstrike.com/en-us/crowdstrike-university/crowdstrike-falcon-certification-program/",
+    verifyUrl: "",
+    description: "Covers proactive and reactive threat hunting across the CrowdStrike Falcon platform. Focuses on building advanced queries with CrowdStrike Query Language (CQL), analyzing IOAs and IOCs, pivoting across host and process telemetry, and using Falcon reporting and visualization features.",
+    image: "/TH.jpg"
+  },
+  {
+    title: "AWS Security Architecture: Defense-in-Depth for Production Workloads",
+    provider: "Amazon Web Services",
+    providerUrl: "https://skillbuilder.aws",
+    url: "https://skillbuilder.aws/learn/M979PDX2YR/aws-security-architecture-defenseindepth-for-production-workloads/HFTEYF6YY3",
+    verifyUrl: "",
+    description: "Covers designing layered defense-in-depth security architectures for production AWS workloads. Combines IAM policies, Service Control Policies (SCPs), and Resource Control Policies (RCPs) with the AWS Shared Responsibility Model to catch failures across control layers and align with frameworks like SOC 2, HIPAA, and PCI DSS.",
+    image: "/defensed.PNG"
+  },
+  {
+    title: "AWS Cloud Practitioner Essentials",
+    provider: "Amazon Web Services",
+    providerUrl: "https://skillbuilder.aws",
+    url: "https://aws.amazon.com/training/learn-about/cloud-practitioner/",
+    verifyUrl: "",
+    description: "Covers foundational AWS Cloud concepts, core compute, storage, networking, and database services, billing and pricing models, and cloud architecture principles.",
+    image: "/cloudp.PNG"
+  },
+  {
+    title: "AWS Security Fundamentals",
+    provider: "Amazon Web Services",
+    providerUrl: "https://skillbuilder.aws",
+    url: "https://skillbuilder.aws/learn/S2N5PM41ZK/aws-security-fundamentals/E71QQGTCRZ",
+    verifyUrl: "",
+    description: "Covers core AWS cloud security concepts, including the Shared Responsibility Model, IAM access control, data encryption, securing network access to AWS resources, and security logging and monitoring services.",
+    image: "/sc.PNG"
   }
 ];
 
